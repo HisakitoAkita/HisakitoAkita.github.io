@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ManAI is a local-first Windows desktop prototype for reviewable AI workflows. A project by HisakitoAkita.">
+<title>ManAI · Project by HisakitoAkita</title>
+<style>
+:root{color-scheme:dark;--bg:#131319;--panel:#1d1d26;--ink:#fcf7ee;--muted:#c9c2ce;--accent:#ffb68f;--line:#403c49}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:1.04rem/1.6 system-ui,sans-serif}main,footer{width:min(70rem,calc(100% - 2.5rem));margin:auto}header{padding:clamp(2.8rem,8vw,6rem) 0 2.5rem;border-bottom:1px solid var(--line)}h1,h2,h3,p{margin:0}h1{font-size:clamp(4.5rem,14vw,9rem);line-height:1;letter-spacing:-.09em;margin:.5rem 0 .8rem}h2{font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:-.04em;line-height:1.17;margin-bottom:.8rem}h3{font-size:1.08rem;margin-bottom:.4rem}.hero{font-size:clamp(1.2rem,3.4vw,2rem);line-height:1.3;max-width:28ch}p{color:var(--muted);max-width:67ch}a{color:var(--accent);text-underline-offset:.25em}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.kicker,.tag,.step{font:700 .78rem/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.tag{display:inline-block;border:1px solid var(--line);padding:.34rem .65rem;border-radius:100vmax;margin:.95rem .3rem 0 0}header .by{margin-top:1.2rem}section{margin:2.5rem 0}.steps{list-style:none;margin:1.3rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}.steps li{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:1.05rem}.step{display:block;margin-bottom:.7rem}figure{margin:1.25rem 0 0}img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:.8rem}figcaption{margin-top:.7rem;color:var(--muted);font-size:.95rem}footer{padding:1.15rem 0 2.5rem;border-top:1px solid var(--line)}@media(max-width:620px){.steps{grid-template-columns:1fr}section{margin:2rem 0}}
+</style>
+</head>
+<body><main>
+<header>
+<p class="kicker">Project showcase / Windows desktop</p>
+<h1>ManAI</h1>
+<p class="hero">A local-first workspace for AI tasks you can review before accepting.</p>
+<p class="by">Built by <a href="https://github.com/HisakitoAkita">HisakitoAkita</a></p>
+<span class="tag">0.8.7-rc.8 · prototype</span><span class="tag">Tauri · Rust · React · SQLite</span>
+</header>
+<section aria-labelledby="workflow">
+<h2 id="workflow">From a brief to an approved result</h2>
+<p>ManAI keeps the plan, agent roles, outputs, and run history together, so the next review can pick up from the work already done.</p>
+<ol class="steps">
+<li><span class="step">01 / Plan</span><h3>Approve the brief</h3><p>Define a task, assign separate executor and reviewer roles, and approve the plan before work starts.</p></li>
+<li><span class="step">02 / Run</span><h3>Generate and review</h3><p>The executor produces a text artifact. A separate reviewer checks the result against the brief.</p></li>
+<li><span class="step">03 / Decide</span><h3>Keep the final say</h3><p>A person reviews the evidence and accepts or rejects the final result. The run records the decision.</p></li>
+</ol>
+</section>
+<section aria-labelledby="evidence">
+<h2 id="evidence">Evidence: 05:17 Coffee</h2>
+<p>A test workflow for a fictional coffee landing page. The screenshot shows the task statuses, stored review records, and final human acceptance in ManAI.</p>
+<figure><a href="manai-approval.png"><img src="manai-approval.png" width="1440" height="1000" alt="ManAI test run with accepted planning, execution and review tasks, two structured review records, and an accepted human review step"></a>
+<figcaption>Screenshot from a controlled test with sample data, not a live provider run. <a href="manai-approval.png">Open full-size screenshot</a>.</figcaption></figure>
+</section>
+<section aria-labelledby="scope">
+<h2 id="scope">What this prototype covers</h2>
+<p>ManAI runs text and artifact workflows. It does not edit project files, run arbitrary shell commands, or deploy to GitHub. The Windows installer and live-provider checks are still pending. The app source is private; this page is a public project overview.</p>
+</section>
+</main><footer><a href="https://github.com/HisakitoAkita">HisakitoAkita on GitHub</a></footer></body>
+</html>
